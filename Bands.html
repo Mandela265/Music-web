@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bands | UNIMA Music Society</title>
+<link rel="stylesheet" href="bands.css">
+</head>
+<body>
+
+<!-- ========== 1. MENU ========== -->
+<header>
+  <b>Music Society</b>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Events.html">Events</a>
+    <a href="Bands.html" class="active">Bands</a>
+    <a href="Gallery.html">Gallery</a>
+     <a href="Announcements.html">Announcements</a>
+    <a href="Auth.html">Join Us</a>
+  </nav>
+</header>
+
+<!-- ========== 2. PAGE HEADING ========== -->
+<section class="banner">
+  <h1>Our Bands</h1>
+  <p>Meet our bands and explore their songs.</p>
+</section>
+
+<main>
+  <!-- ========== 3. BAND CARDS ==========
+       To add a band, copy one whole <article> ... </article> -->
+  <section class="bands">
+    <article class="card">
+      <h2>Staf Band</h2>
+      <p>Lively rhythms that blend local sounds with modern grooves.</p>
+      <details>
+        <summary>View catalog</summary>
+        <ul>
+          <li>Kusangalala</li>
+          <li>Demo Song B</li>
+        </ul>
+      </details>
+    </article>
+
+    <article class="card">
+      <h2>Amalume band</h2>
+      <p>Rich vocal harmonies and uplifting live performances.</p>
+      <details>
+        <summary>View catalog</summary>
+        <ul>
+          <li>Demo Song C</li>
+          <li>Demo Song D</li>
+        </ul>
+      </details>
+    </article>
+
+    <article class="card">
+      <h2>Band Three</h2>
+      <p>Smooth melodies with room for every player to shine.</p>
+      <details>
+        <summary>View catalog</summary>
+        <ul>
+          <li>Demo Song E</li>
+          <li>Demo Song F</li>
+        </ul>
+      </details>
+    </article>
+  </section>
+
+  <!-- ========== 4. PRACTICE TIMETABLE ========== -->
+  <section class="box">
+    <h2>Practice Timetable</h2>
+
+    <!-- Login for executives and admin -->
+    <form id="loginForm">
+      <input id="loginReg" placeholder="Registration number" required>
+      <input id="loginPass" type="password" placeholder="Password" required>
+      <button>Log in</button>
+    </form>
+    <p id="welcome" hidden><span></span> <button id="logout">Log out</button></p>
+    <p id="message" aria-live="polite"></p>
+
+    <!-- Only executives and admin see this form -->
+    <form id="practiceForm" hidden>
+      <select id="band"></select>
+      <select id="day"></select>
+      <label>From <input type="time" id="from" required></label>
+      <label>To <input type="time" id="to" required></label>
+      <button id="save">Add practice</button>
+    </form>
+
+    <!-- Monday to Sunday: filled in by bands.js -->
+    <div id="timetable" class="week"></div>
+  </section>
+
+  <!-- ========== 5. ADMIN ONLY: registration numbers ========== -->
+  <section class="box" id="adminPanel" hidden>
+    <h2>Who Can Edit</h2>
+    <form id="accountForm">
+      <input id="newReg" placeholder="Registration number" required>
+      <input id="newPass" placeholder="Temporary password" required>
+      <select id="newRole"><option>Executive</option><option>Admin</option></select>
+      <button>Add person</button>
+    </form>
+    <ul id="accounts"></ul>
+  </section>
+</main>
+
+<script src="bands.js"></script>
+</body>
+</html>

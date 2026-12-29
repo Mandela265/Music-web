@@ -1,0 +1,13 @@
+# Private environment files
+.env
+.env.*
+
+# Dependencies
+node_module/
+
+# Temporary files
+*.log
+
+# System files
+.DS_Store
+Thumb.db

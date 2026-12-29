@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events | UNIMA Music Society</title>
+<link rel="stylesheet" href="events.css">
+</head>
+<body>
+<!-- ========== 1. MENU ========== -->
+<header>
+  <a class="brand" href="index.html">
+    <span class="logo">♫</span>
+    <span><b>Music Society</b><small>Turning Passion into Sound</small></span>
+  </a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Events.html" class="active">Events</a>
+    <a href="Bands.html">Bands</a>
+    <a href="Auth.html">Join Us</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h1>Our Events</h1>
+  <p>Rehearsals, shows and gatherings you should not miss.</p>
+</section>
+
+<main>
+  <!-- ========== 2. EVENT CARDS (filled in by events.js) ========== -->
+  <h2>Upcoming Events</h2>
+  <section id="upcoming" class="grid"></section>
+  <h2>Past Events</h2>
+  <section id="past" class="grid"></section>
+
+  <!-- ========== 3. EXECUTIVE / ADMIN ONLY ========== -->
+  <section class="box">
+    <form id="loginForm">
+      <input id="loginReg" placeholder="Registration number" aria-label="Registration number" required>
+      <input id="loginPass" type="password" placeholder="Password" aria-label="Password" required>
+      <button>Executive / Admin login</button>
+    </form>
+    <form id="eventForm" hidden>
+      <input id="name" placeholder="Event name" aria-label="Event name" required>
+      <input id="date" type="date" aria-label="Date" required>
+      <input id="time" type="time" aria-label="Time" required>
+      <input id="venue" placeholder="Venue" aria-label="Venue" required>
+      <textarea id="about" placeholder="Description" aria-label="Description" required></textarea>
+      <button>Add event</button>
+      <button type="button" id="logout">Log out</button>
+    </form>
+    <p id="message" aria-live="polite"></p>
+  </section>
+</main>
+<script src="events.js"></script>
+</body>
+</html>

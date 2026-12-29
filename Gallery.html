@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | UNIMA Music Society</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Merriweather:wght@700;900&display=swap"
+    rel="stylesheet">
+  <!-- All the styling is in about.css -->
+  <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+
+
+
+
+  <!-- ===== HEADER: logo, name and menu links ===== -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><span class="logo">♫</span><span><b>Music Society</b><small>Turning Passion
+            into Sound</small></span></a>
+      <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav id="menu">
+        <a href="index.html">Home</a><a href="About.html">About</a><a href="Events.html">Events</a>
+        <a href="bands.html">Bands</a><a class="active" href="Gallery.html">Gallery</a><a
+          href="announcements.html">Announcements</a>
+        <a class="btn-gold" href="Auth.html">Join Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== PHOTO SHOWCASE: copy a <button> line to add a photo; alt is its caption ===== -->
+    <section class="showcase">
+      <div class="wrap">
+        <h1>Our Gallery</h1>
+        <p>Moments that turned our passion into sound.</p>
+        <figure class="stage"><img id="big" alt="">
+          <figcaption id="caption"></figcaption>
+        </figure>
+        <div class="thumbs">
+          <button><img src="mus2.jpg" alt="Society gathering"></button>
+          <button><img src="mus 6.jpg" alt="Practice session"></button>
+          <button><img src="mus 3.jpg" alt="Members performing"></button>
+          <button><img src="mus 8.jpg" alt="Members performing"></button>
+          <button><img src="devid.jpg" alt="Member performing"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXECUTIVE MEMBERS: change the names, roles and photo file names ===== -->
+    <section class="alt">
+      <div class="wrap">
+        <h2>Our Executive Committee</h2>
+        <div class="team">
+          <button class="arrow prev" aria-label="Previous member">‹</button>
+          <div class="track">
+            <article class="member">
+              <div class="face">P<img src="Don.jpg" alt="President" onerror="this.remove()"></div>
+              <h3>Enerst Namoto</h3>
+              <p>President</p>
+            </article>
+            <article class="member">
+              <div class="face"><img src="Joseph.jpg" alt="Vice President" onerror="this.remove()"></div>
+              <h3>Joseph Ntukanika</h3>
+              <p>Vice President</p>
+            </article>
+            <article class="member">
+              <div class="face">S<img src="prince.jpg" alt="General Secretary" onerror="this.remove()"></div>
+              <h3>Prince Francisco</h3>
+              <p>General Secretary</p>
+            </article>
+            <article class="member">
+              <div class="face">T<img src="treasurer.jpg" alt="Treasurer" onerror="this.remove()"></div>
+              <h3>Member Name</h3>
+              <p>Treasurer</p>
+            </article>
+            <article class="member">
+              <div class="face">MD<img src="Dbrah.jpg" alt="Music Director" onerror="this.remove()"></div>
+              <h3>Deborah Kumwembe</h3>
+              <p>Welfare Director/officer</p>
+            </article>
+            <article class="member">
+              <div class="face"><img src="mus 6.jpg" alt="Seth Thom" onerror="this.remove()"></div>
+              <h3>Michael Kachola</h3>
+              <p>Plublicity Cordinator</p>
+            </article>
+
+            <article class="member">
+              <div class="face"><img src="Osman.jpg" alt="Seth Thom" onerror="this.remove()"></div>
+              <h3>Osman Sitolo</h3>
+              <p>Event Organizer</p>
+            </article>
+            <article class="member">
+              <div class="face"><img src="mus 9.jpg" alt="Seth Thom" onerror="this.remove()"></div>
+              <h3>Seth Thom</h3>
+              <p>Sports Director</p>
+            </article>
+            <article class="member">
+              <div class="face"><img src="mus 9.jpg" alt="Seth Thom" onerror="this.remove()"></div>
+              <h3>Seth Thom</h3>
+              <p>Member of Paliament</p>
+            </article>
+          </div>
+          <button class="arrow next" aria-label="Next member">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WEB DEVELOPER: change the name, text and photo (developer.jpg) ===== -->
+    <section class="wrap">
+      <h2>Meet the Web Developer</h2>
+      <article class="developer">
+        <div class="face">ME<img src="mus 10.jpg" alt="The web developer" onerror="this.remove()"></div>
+        <div class="info">
+          <h3>Vincent Mphozongo</h3>
+          <small>Web Developer</small>
+          <p>I designed and built this website to give the Music Society a home online, where members and friends can
+            learn about us, see our moments and join the community.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== BIG PHOTO VIEW ===== -->
+    <dialog id="viewer"><img alt=""><button id="back">‹ Previous</button><button id="close">Close</button><button
+        id="forward">Next ›</button></dialog>
+  </main>
+
+  <footer>
+    <div class="wrap cols">
+      <div>
+        <h4>Music Society</h4>
+        <p>Turning Passion into Sound. University of Malawi.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4><a href="About.html">About</a><a href="Events.html">Events</a><a
+          href="Gallery.html">Gallery</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>P.O. Box 280, Zomba<br>musicsociety@example.com</p>
+      </div>
+      <div>
+        <h4>Follow Us</h4><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> UNIMA Music Society</p>
+  </footer>
+  <script src="gallery.js"></script>
+</body>
+
+</html>

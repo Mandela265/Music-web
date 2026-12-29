@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Announcements and Voting | UNIMA Music Society</title>
+<link rel="stylesheet" href="news.css">
+</head>
+<body>
+<header><b>♫ Music Society</b><nav><a href="index.html">Home</a><a href="About.html">About</a><a href="Events.html">Events</a><a href="Bands.html">Bands</a><a href="Gallery.html">Gallery</a></nav></header>
+<section class="banner"><h1>Announcements and Elections</h1><p>Stay informed. Have your say.</p></section>
+<main>
+  <!-- LOG IN -->
+  <section class="box">
+    <form id="login"><input id="reg" placeholder="Registration number" required><input id="pass" type="password" placeholder="Password" required><button>Log in</button></form>
+    <p id="who" hidden><span></span> <button id="logout">Log out</button></p>
+    <p id="msg" aria-live="polite"></p>
+  </section>
+
+  <!-- 1. ANNOUNCEMENTS -->
+  <h2>Announcements</h2>
+  <form id="post" class="box" hidden>
+    <input id="title" placeholder="Title" required>
+    <select id="category"><option>General Announcements</option><option>Upcoming Events</option><option>Meetings</option><option>Important Notices</option><option>Executive Updates</option></select>
+    <textarea id="body" rows="3" placeholder="Description" required></textarea>
+    <button id="postButton">Publish</button>
+  </form>
+  <div id="news" class="grid"></div>
+
+  <!-- 2. VOTING -->
+  <h2>Executive Elections 2027</h2>
+  <div id="election"></div>
+
+  <!-- 3. ADMIN ONLY -->
+  <section id="admin" class="box" hidden>
+    <h2>Election management</h2>
+    <form id="candidate">
+      <input id="cname" placeholder="Candidate full name" required>
+      <input id="position" placeholder="Position, e.g. President" required>
+      <input id="bio" placeholder="Short biography (optional)">
+      <label>Photo <input id="photo" type="file" accept="image/*"></label>
+      <button>Add candidate</button>
+    </form>
+    <div id="manage"></div>
+  </section>
+</main>
+<script src="news.js"></script>
+</body>
+</html>
